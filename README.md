@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yourusername&color=2c5364&style=flat-square&label=Profile+Views">
-  <img src="https://img.shields.io/github/followers/yourusername?style=flat-square&color=2c5364&label=Followers">
+  <img src="https://komarev.com/ghpvc/?username=chico-geo&color=2c5364&style=flat-square&label=Profile+Views">
+  <img src="https://img.shields.io/github/followers/chico-geo?style=flat-square&color=2c5364&label=Followers">
 </p>
 
 </div>
