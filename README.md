@@ -7,7 +7,7 @@ I’m pursuing an engineering degree in electromechanics at IPSAS in Sfax after 
 ## Featured projects
 
 - **OCR Desktop** converts screenshots into editable code. It detects the programming language, preserves indentation, and exports source files such as Python or HTML. The repo includes a short demo, Windows setup instructions, and tests. [Repository](https://github.com/Chico-geo/ocr-desktop) · [Demo](https://github.com/Chico-geo/ocr-desktop#demo)
-- **ISGM CableCalc** is a React and TypeScript tool for calculating cable cross-sections in low-voltage installations. [Repository](https://github.com/Chico-geo/ISGM-CableCalc)
+- **ISGM CableCalc** is a React and TypeScript tool for calculating cable cross-sections in low-voltage installations. [Repository](https://github.com/Chico-geo/ISGM-CableCalc) · [Live calculator](https://isgm-cable-calc.vercel.app)
 
 ## Industrial experience
 
